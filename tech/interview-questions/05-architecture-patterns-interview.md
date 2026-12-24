@@ -3,7 +3,7 @@
 **Уровень:** Middle+ / Senior  
 **Язык:** русский  
 **Длительность блока:** около 60 мин  
-**Источники:** `PRINCIPLES_SOLID_DRY_KISS_YAGNI.md`, `DESIGN_PATTERNS_GUIDE.md`, `REACT_PATTERNS_GUIDE.md`, `CLEAN_ARCHITECTURE_GUIDE.md`, `ARCHITECTURE_METHODOLOGIES.md`, `06-next-ssr-interview.md`
+**Источники:** `PRINCIPLES_SOLID_DRY_KISS_YAGNI.md`, `DESIGN_PATTERNS_GUIDE.md`, `REACT_PATTERNS_GUIDE.md`, `CLEAN_ARCHITECTURE_GUIDE.md`, `ARCHITECTURE_METHODOLOGIES.md`, `06-html-css-tests-next-interview.md`
 
 ---
 
@@ -1084,7 +1084,7 @@ export function Header() {
 
 ## Блок 4. Next.js и рендеринг (~8 мин)
 
-*Виды рендеринга и модель App Router. Подробнее тема разобрана в `06-next-ssr-interview.md`.*
+*Виды рендеринга и модель App Router. Подробнее тема разобрана в комбинированном моке [HTML, CSS, тесты, Next.js](./06-html-css-tests-next-interview.md).*
 
 ### 12. CSR, SSR, SSG, ISR - что выбрать для лендинга, каталога и личного кабинета?
 
